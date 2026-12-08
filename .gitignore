@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+# dataset files are not redistributed (see data/README.md)
+data/*.npy
+data/synthetic/
+weights/*_retrained.*
+outputs/
+.DS_Store
